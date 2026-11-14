@@ -1,9 +1,13 @@
-# Border Observatory for Peace and Development (BOPD)
-## Data Governance, Safeguarding Policy & Dynamic Frontier Assessment Framework (DFAF)
+Adré Frontier Observatory (AFO)
+(Formerly operating as the Border Observatory for Peace and Development - BOPD)
 
-> **Document Status:** Active Operational Governance Standard  
-> **Repository:** `bopdobservatory/bopd-governance`  
-> **Target Standard:** Audit-Ready / Open Data Compliance  
+Data Governance, Safeguarding Policy & Dynamic Frontier Assessment Framework (DFAF)
+
+Institutional Transition Notice: As of November 2026, this entity formally operates under its registered institutional designation, Adré Frontier Observatory (AFO) . All data governance protocols, safeguarding standards ("Do No Harm"), clinical neutrality doctrines, and the Dynamic Frontier Assessment Framework (DFAF) established under BOPD remain fully active and binding under AFO.
+
+Document Status: Active Operational Governance Standard
+Repository:bopdobservatory/bopd-governance (Maintained for link continuity)
+Target Standard: Audit-Ready / Open Data Compliance  
 
 ---
 
